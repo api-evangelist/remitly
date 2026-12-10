@@ -72,15 +72,69 @@ Remitly is a Seattle-based digital financial services provider for immigrants an
 
 Everything profiled for Remitly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/remitly/](https://apis.io/providers/remitly/)** — or go straight to one of the APIs or properties below.
 
+### APIs (3)
+
+- [Remitly API](https://apis.io/apis/remitly/remitly-api/) — Remitly provides two partner APIs: Transfers API for direct cross‑border transfers and Payouts API for payee accounts. Documentation is at the developer…
+- [Remitly Payouts API Payee accounts A Remitly account for each payee. Payees register for API](https://apis.io/apis/remitly/payouts-api/) — Remitly Payouts API Payee accounts A Remitly account for each payee. Payees register for API as documented publicly. Contract generated from the…
+- [Remitly Transfers API Direct transfers Cross-border sending inside your product. You col API](https://apis.io/apis/remitly/transfers-api/) — Remitly Transfers API Direct transfers Cross-border sending inside your product. You col API as documented publicly. Contract generated from the…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Remitly Webhooks](https://apis.io/asyncapis/remitly/remitly-webhooks/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [GetV1PayeesPayeeidResponse](https://apis.io/schemas/remitly/remitly-get-v1-payees-payeeid-response/)
+- [GetV1ReportsReportidResponse](https://apis.io/schemas/remitly/remitly-get-v1-reports-reportid-response/)
+- [GetV1TransfersTr01J8Z3K2M9Qx4V7R1Tbn6Wec5DResponse](https://apis.io/schemas/remitly/remitly-get-v1-transfers-tr01-j8-z3-k2-m9-qx4-v7-r1-tbn6-wec5-dresponse/)
+- [PostTransfersRequest](https://apis.io/schemas/remitly/remitly-post-transfers-request/)
+- [PostV1PayoutsRequest](https://apis.io/schemas/remitly/remitly-post-v1-payouts-request/)
+- [PostV1PayoutsResponse](https://apis.io/schemas/remitly/remitly-post-v1-payouts-response/)
+- [PostV1QuotesRequest](https://apis.io/schemas/remitly/remitly-post-v1-quotes-request/)
+- [PostV1QuotesResponse](https://apis.io/schemas/remitly/remitly-post-v1-quotes-response/)
+- [PostV1ReportsRequest](https://apis.io/schemas/remitly/remitly-post-v1-reports-request/)
+- [PostV1ReportsResponse](https://apis.io/schemas/remitly/remitly-post-v1-reports-response/)
+- [PostV1SendersRequest](https://apis.io/schemas/remitly/remitly-post-v1-senders-request/)
+- [PostV1SendersResponse](https://apis.io/schemas/remitly/remitly-post-v1-senders-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Remitly Context](https://apis.io/jsonld/remitly/remitly-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Remitly API Rules](https://apis.io/rules/remitly/remitly-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Remitly Authentication](https://apis.io/security/remitly/remitly-authentication/)
 - [Remitly Domain Security](https://apis.io/security/remitly/remitly-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Remitly Scopes](https://apis.io/scopes/remitly/remitly-scopes/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Remitly Rate Limits](https://apis.io/rate-limits/remitly/remitly-rate-limits/)
 
 ## Where to find this API
 
@@ -88,8 +142,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.remitly.com)
 - [Documentation](https://developer.remitly.com/)
+- [Getting started](https://developer.remitly.com/docs/getting-started)
 - [Support](https://www.remitly.com/us/en/help)
 - [Blog](https://www.remitly.com/blog/)
+- [Security](https://www.remitly.com/us/en/home/security)
 - [Compliance](https://www.remitly.com/us/en/home/licenses)
 - [Terms of service](https://www.remitly.com/us/en/home/agreement)
 - [Privacy policy](https://www.remitly.com/us/en/home/notice)
@@ -97,16 +153,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 28.9 |
+| Access clarity | 38.3 |
 
 **Agent readiness 0.0** — human-only
 
@@ -131,8 +187,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.4** — Payments
+**Regulatory alignment 16.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/remitly/](https://apis.io/providers/remitly/).
 
