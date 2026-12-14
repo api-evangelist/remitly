@@ -143,6 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.remitly.com)
 - [Documentation](https://developer.remitly.com/)
 - [Getting started](https://developer.remitly.com/docs/getting-started)
+- [Pricing](https://developer.remitly.com/pricing)
 - [Support](https://www.remitly.com/us/en/help)
 - [Blog](https://www.remitly.com/blog/)
 - [Security](https://www.remitly.com/us/en/home/security)
